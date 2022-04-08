@@ -30,8 +30,11 @@ Crediting Period	15 Mar 10 - 14 Mar 20 (Fixed)
 ____________
 Requests for Issuance and related documentation	
 ## Monitoring report: 15 Mar 2010 - 30 Sep 2010 
+_________
 Issuance request state: Issued
+________
 CERs requested up to 31 December 2012: 48250
+___________
 Serial Range: Block start: IN-5-131679992-1-1-0-1168      Block end: IN-5-131728241-1-1-0-1168
 _______________________________
 
@@ -40,23 +43,23 @@ Issuance request state: Issued
 CERs requested up to 31 December 2012: 65767
 Serial Range: Block start: IN-5-142061483-1-1-0-1168      Block end: IN-5-142127249-1-1-0-1168
 ______________________
-
-
-Monitoring report: 01 Sep 2011 - 30 Jun 2012 (408 KB)
+## Monitoring report: 01 Sep 2011 - 30 Jun 2012 
+___________
 Issuance request state: Issued
+_______________
 CERs requested up to 31 December 2012: 59272
+________________
 Serial Range: Block start: IN-5-165707155-1-1-0-1168      Block end: IN-5-165766426-1-1-0-1168
-[Full view and history]
-
-
-Monitoring report: 01 Jul 2012 - 30 Sep 2012 (379 KB)
+_______________________
+## Monitoring report: 01 Jul 2012 - 30 Sep 2012
+______________
 Issuance request state: Issued
 CERs requested up to 31 December 2012: 29089
 Serial Range: Block start: IN-5-170760279-1-1-0-1168      Block end: IN-5-170789367-1-1-0-1168
 [Full view and history]
 
 
-Monitoring report: 01 Oct 2012 - 31 Aug 2013 (292 KB)
+## Monitoring report: 01 Oct 2012 - 31 Aug 2013 (292 KB)
 Issuance request state: Issued
 CERs requested up to 31 December 2012: 7659
 CERs requested from 01 Jan 2013 until 31 December 2020: 58742
